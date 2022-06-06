@@ -4,11 +4,11 @@ Custom linear containers that implement ```Container<T>.data()``` and ```Contain
 
 ## Resources
 
-* [Library DOCS]()
+* [Library DOCS](https://github.com/monoamine11231/MTBase64/wiki/DOCS)
 * [Examples](https://github.com/monoamine11231/MTBase64/tree/main/Examples)
 
 ## Installing
 See [home page](https://github.com/monoamine11231/MTBase64#build-and-installation).
 
 ## Getting started
-Documentation of MTBase64 methods are found [here]().
+Documentation of MTBase64 methods are found [here](https://github.com/monoamine11231/MTBase64/wiki/DOCS).
